@@ -1,0 +1,6 @@
+{
+  "name": "Bite",
+  "description": "Offline-first mobile PWA for daily calorie tracking, macro balance, barcode scanning, and healthy eating habits.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
